@@ -1,121 +1,82 @@
-# Hi there, I'm Muhammad Usman 👋
+# Hi, I'm Muhammad Usman 👋
 
-Welcome to my GitHub! I'm an **Information Technology student** passionate about **software development**, **building automation tools**, and **mastering data structures**. Currently focused on practical AI/ML applications and scalable backend systems.
+### BS Information Technology | Python · Data Analytics · AI/ML · Web & Software Engineering
 
----
-
-## 🚀 About Me
-
-I'm an IT Undergraduate at **Govt. Graduate College Satellite Town, Gujranwala**, currently pursuing advanced skills through:
-- **NAVTTC AI/ML Diploma** (concurrent enrollment)
-- **Remote AI/ML Engineering Internship** (Developers Hub Corporation, July 2026)
-
-My goal is to build **efficient, secure, and scalable solutions** that solve real-world problems using modern technologies.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/muhammadusman937)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](www.linkedin.com/in/muhammadusman937)
 
 ---
 
-## 💻 Tech Stack & Tools
+## 👋 About Me
 
-### Languages
-- **Python** — Primary language for automation, ML, and web development
-- **C++** — Data structures and algorithms
-- **OOP Concepts** — Solid design principles and patterns
+I'm a **BS Information Technology** student with training in **Artificial Intelligence and Machine Learning**, focused on building practical software, data-driven solutions, and clean backend systems.
 
-### Core Technologies
-- **Web Development** — Flask REST APIs, JWT Authentication, SQLite
-- **Machine Learning** — PyTorch, scikit-learn, LangChain, FAISS, Gemini API
-- **Tools & DevOps** — Git, GitHub, OS Module scripting, Command-line automation
-- **Data Processing** — PDF/DOCX parsing, Excel automation, TF-IDF, GridSearchCV
+I care about understanding why a design or solution works—not just getting code to compile or run. My work spans backend web applications, relational database design, data analysis, and AI/ML workflows.
+
+* 🎓 **Education:** Bachelor of Science in Information Technology (BSIT)
+* 🤖 **AI & Data:** Certificate in Artificial Intelligence & Machine Learning; hands-on work with Python, data analysis, and ML workflows
+* 💻 **Software & Web:** Building modular applications, database-backed systems, and structured workflows
+* 🧩 **Approach:** Logical problem-solving, clear architecture, and documenting technical decisions
 
 ---
 
-## 🔥 What I'm Working On
+## 🧭 Learning & Building Path
 
-- 🔐 **Secure Online Voting Web App** — Flask REST API with JWT-based authentication, role-based access control (RBAC), SQLite database, and encrypted ballot handling
-- 📄 **Automated Resume Screener** — Intelligent resume parsing (PDF/DOCX), weighted scoring system, Excel-based output generation
-- 🤖 **RAG-based Chatbot** — LangChain + FAISS + Google Gemini with Streamlit frontend
-- 🏠 **Multimodal Housing Price Predictor** — CNN + tabular data fusion using PyTorch
-- 🎯 **LLM-Powered Ticket Tagger** — Zero-shot/few-shot classification with baseline comparison (TF-IDF + Logistic Regression)
-- 📊 **Churn Prediction Pipeline** — End-to-end ML pipeline with hyperparameter tuning (GridSearchCV) and model serialization (joblib)
+Core CS & Programming → Database Design & Backend Development → Data Analysis & AI/ML → End-to-End Applied Projects
+
+I use focused practice exercises to strengthen fundamentals and full project repositories to show how architecture, data, and application logic fit together.
 
 ---
 
-## 📚 Areas of Expertise
+## 🛠️ Skills & Technologies
 
-| Area | Skills |
-|------|--------|
-| **Machine Learning** | PyTorch, scikit-learn, LangChain, FAISS, Model fine-tuning, Hyperparameter optimization |
-| **Data Processing** | PDF/DOCX parsing, Excel automation, TF-IDF, Data cleaning & transformation |
-| **Algorithms** | Data structures, Linear/Binary search, Stacks, Linked lists, Sorting algorithms |
-| **Security** | Authentication & Authorization, Cryptography basics, Secure API design |
+**Languages & Backend**
+* Python · Flask · SQL · SQLite · MySQL
 
----
+**Data Analytics & AI/ML**
+* Machine Learning & Deep Learning Fundamentals · Data Preprocessing & Analysis · Python Data Stack
 
-## 🎓 Recent Accomplishments
-
-✅ **Completed AI/ML Engineering Internship** (Developers Hub Corporation, July 2026)
-- Delivered 4+ production-ready ML projects
-- Worked with modern frameworks: LangChain, PyTorch, Streamlit, Google Gemini API
-- Debugged complex library version conflicts and API integration issues
-
-✅ **NAVTTC AI/ML Diploma** — Pursuing alongside BS-IT degree
-
-✅ **Soft Skills Certification** — OEC & IC MPD training completed
+**Software Engineering & Tools**
+* Modular Architecture & Blueprints · Role-Based Access Control (RBAC) · Git & GitHub · VS Code · MS Office Operations
 
 ---
 
-## 🌱 Continuous Learning
+## 🚀 Featured Projects
 
-Currently studying and mastering:
-- Advanced data structures and algorithms
-- Operating systems and system design
-- Multivariable calculus and mathematical foundations for ML
-- Business management and leadership principles
+### 🏥 Hospital Management System (HMS)
+*Python · Flask · SQLite / MySQL · Modular Blueprints · Role-Based Access Control*
 
----
+A database-backed hospital management application built with a modular Flask structure, relational persistence, and role-based access control to separate user workflows and permissions cleanly.
 
-## 📊 GitHub Stats
+* **Why it matters:** Demonstrates structured backend routing, database integration, and access-control logic in a practical domain.
 
-```
-🐍 Python       ████████████████░░ 85%
-C++            ████████░░░░░░░░░░ 10%
-Markdown       ██░░░░░░░░░░░░░░░░  5%
-```
+### 📊 [Add Data Analytics / AI/ML Project Title]
+*Python · Pandas · Data Analysis / ML*
 
----
+[Brief 1–2 sentence summary of the problem, dataset/approach, and key finding or model outcome.]
 
-## 🎯 Current Focus
+### 🛠️ [Add Second Project or Utility Title]
+*[Tech Stack]*
 
-1. **Deepening expertise** in data structures and algorithms
-2. **Building production-grade applications** with proper documentation and testing
-3. **Preparing for technical recruitment** in AI/ML and backend engineering roles
-4. **Contributing** to automation and open-source projects
+[Brief 1–2 sentence summary of what it builds and why the engineering approach matters.]
 
 ---
 
-## 📬 Connect With Me
+## 📚 Practice & Foundations
 
-- **LinkedIn** — [linkedin.com/in/muhammad-usman-949b68368](https://www.linkedin.com/in/muhammad-usman-949b68368)
-- **Email** — [2024gcc405@gmail.com](mailto:2024gcc405@gmail.com)
-- **Location** — Gujranwala, Pakistan 🇵🇰
-
----
-
-## 💡 Philosophy
-
-> *"Code is poetry. Build things that matter. Keep learning every single day."*
-
-I believe in writing **clean, maintainable code**, **comprehensive documentation**, and **continuous improvement**. Every project is an opportunity to learn and grow.
+* **[CS50P / Python Practice Repo]** — Core Python syntax, problem-solving, and testing fundamentals
+* **[SQL & Database Exercises]** — Schema design, queries, and relational data handling
+* **[AI / ML Notebooks]** — Data preparation, exploratory work, and model experimentation
 
 ---
 
-## 📈 Fun Facts
+## 🎓 Certifications & Training
 
-- 🎯 Passionate about automation — I build tools to solve repetitive problems
-- 🧠 Love understanding how things work under the hood
-- 🚀 Interested in scalable backend systems and distributed computing
-- 📖 Always reading documentation and technical blogs
+* **Certificate in Artificial Intelligence & Machine Learning** — [Issuing Institution / Program, Year]
+* **[Add Additional Certification, e.g., Data Analytics / Cloud / Networking]** — [Issuing Institution, Year]
 
 ---
 
-**Feel free to explore my repositories, contribute, or reach out!** I'm always excited to collaborate and learn from the community. 🤝
+## 🌱 Current Direction
+
+I'm focused on building end-to-end projects that combine **Python, data analytics, AI/ML, and clean application architecture**, while clearly documenting the problem, design choices, and results in every repository.
